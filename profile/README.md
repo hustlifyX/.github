@@ -155,7 +155,7 @@ Building a product, transforming a business, or interested in what we're creatin
 
 <div align="center">
 
-  <a href="https://hustlify.in/">
+  <a href="https://hustlifylabs.com/">
     <img alt="Contact Hustlify via its website" src="https://img.shields.io/badge/VISIT-HUSTLIFY.IN-E54835?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=FFFFFF&amp;labelColor=17191F" />
   </a>
 
